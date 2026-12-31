@@ -1,0 +1,10 @@
+.env
+
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
+token.txt
+*.sql
